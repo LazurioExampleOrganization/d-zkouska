@@ -1,2 +1,3 @@
 # d-zkouska
-Zkouška D: strojová identita GitHubu v Pracovním Prostředí (smyšlený obsah, po zkoušce se smaže)
+
+Smyšlený zkušební repozitář pro zkoušku strojové identity GitHubu v Pracovním Prostředí (varianta D). Neobsahuje žádná skutečná data. Po zkoušce se smaže (LazurioExampleOrganization_GEN3#42).
